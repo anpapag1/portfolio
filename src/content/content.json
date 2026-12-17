@@ -70,7 +70,7 @@
           {
             "label": "Hotbed",
             "url": "hotbed.kommwtria.com",
-            "sub": "ER diagram editor",
+            "sub": "3D print ordering",
             "icon": "hotbed_logo.png"
           }
         ]
@@ -81,9 +81,41 @@
       "label": "PROJECTS",
       "color": "#fb923c",
       "width": 360,
-      "height": 430,
+      "height": 610,
       "content": {
         "items": [
+          {
+            "name": "FanCoils Hub",
+            "desc": "Wall controller for fan coil units: an ESP32 touch hub talks to ESP32 nodes over ESP-NOW, with optional Home Assistant over MQTT.",
+            "tags": ["ESP32", "C++", "IoT", "Home Automation"],
+            "year": "2026",
+            "stars": "Hardware",
+            "github": "https://github.com/anpapag1/fancoils-hub"
+          },
+          {
+            "name": "Jira Widget",
+            "desc": "Native macOS widgets that run any JQL query on your desktop, with themes, paging and a menu bar app.",
+            "tags": ["Swift", "WidgetKit", "SwiftUI"],
+            "year": "2026",
+            "stars": "macOS",
+            "github": "https://github.com/anpapag1/jira-widget"
+          },
+          {
+            "name": "Hotbed",
+            "desc": "Lightweight ordering utility where friends request 3D prints from me.",
+            "tags": ["3D Print", "Web UI"],
+            "year": "2026",
+            "stars": "Web",
+            "url": "https://hotbed.kommwtria.com"
+          },
+          {
+            "name": "Lablary",
+            "desc": "Mobile label design studio for thermal printer owners: pick an icon, add text, export a PNG.",
+            "tags": ["React Native", "Expo", "TypeScript"],
+            "year": "2026",
+            "stars": "Mobile",
+            "github": "https://github.com/anpapag1/lablary"
+          },
           {
             "name": "KommPad",
             "desc": "Custom 4-key macro pad with bespoke PCB, 3D printed chassis, and Arduino C++ firmware with deej audio control.",
@@ -99,22 +131,6 @@
             "year": "2024",
             "stars": "Web",
             "github": "https://github.com/anpapag1/er-tool"
-          },
-          {
-            "name": "Fairs",
-            "desc": "Mobile expense and bill splitting app for group trips and events with offline balance tracking.",
-            "tags": ["React Native", "Expo", "UI/UX"],
-            "year": "2024",
-            "stars": "Mobile",
-            "github": "https://github.com/anpapag1/fairs"
-          },
-          {
-            "name": "Relay",
-            "desc": "Automated WordPress site migration and staging sync tool without manual database exports.",
-            "tags": ["React", "TypeScript", "Tooling"],
-            "year": "2023",
-            "stars": "Tool",
-            "github": "https://github.com/anpapag1/relay"
           }
         ]
       }
@@ -124,7 +140,7 @@
       "label": "EDUCATION",
       "color": "#38bdf8",
       "width": 330,
-      "height": 230,
+      "height": 265,
       "content": {
         "education": [
           {
@@ -132,7 +148,7 @@
             "school": "Democritus University of Thrace",
             "location": "Kavala, Greece",
             "period": "2023 — 2026",
-            "desc": "Computer Science degree focusing on systems programming, data structures, and computer architecture.",
+            "desc": "Computer Science degree focusing on systems programming, data structures, and computer architecture. Thesis: Smart Automation and Control Systems in Home Environment.",
             "highlights": ["Software Dev", "Embedded Systems", "Algorithms", "IoT"]
           }
         ]
@@ -143,20 +159,14 @@
       "label": "EXPERIENCE",
       "color": "#f472b6",
       "width": 330,
-      "height": 270,
+      "height": 210,
       "content": {
         "positions": [
           {
             "company": "Crowdpolicy",
-            "role": "Developer / Collaborator",
-            "period": "2024 — Present",
-            "desc": "Building full-stack web applications, civic tech platforms, and digital innovation projects."
-          },
-          {
-            "company": "Campus Tour Guide",
-            "role": "Volunteer",
-            "period": "2023 — Present",
-            "desc": "Led university CS department tours for visiting high school students."
+            "role": "Full-Stack Developer",
+            "period": "Jun 2026 — Present",
+            "desc": "Building mobile, web, and backend applications for civic tech and digital innovation projects. Worked with 10+ municipalities."
           }
         ]
       }
@@ -212,18 +222,13 @@
       "label": "CONTACT",
       "color": "#fbbf24",
       "width": 290,
-      "height": 270,
+      "height": 225,
       "content": {
         "channels": [
           {
             "label": "Email",
             "value": "antony.papage@gmail.com",
             "href": "mailto:antony.papage@gmail.com"
-          },
-          {
-            "label": "Phone",
-            "value": "+30 6988002664",
-            "href": "tel:+306988002664"
           },
           {
             "label": "GitHub",
