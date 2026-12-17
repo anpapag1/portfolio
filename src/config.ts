@@ -3,9 +3,9 @@ import { DEFAULT_PHYSICS_CONFIG, type PhysicsConfig } from "./physics/types"
 export const SITE_CONFIG = {
   name: "Antonis Papageorgiou · Portfolio",
   author: "Antonis Papageorgiou",
-  title: "CS Student & Developer",
+  title: "CS Graduate & Developer",
   description: "Interactive graph-based physics canvas portfolio.",
-  status: "CS @ DUTH · Dev @ Crowdpolicy",
+  status: "CS Grad @ DUTH · Dev @ Crowdpolicy",
 }
 
 export const VIEWPORT_CONFIG = {

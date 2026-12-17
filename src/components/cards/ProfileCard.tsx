@@ -4,7 +4,7 @@ import { CardLabel } from "./Label"
 export function ProfileCard({ node }: { node: NodeData }) {
   const c = node.content || {}
   const name = c.name || "Antonis Papageorgiou"
-  const title = c.title || "CS Student & Developer"
+  const title = c.title || "CS Graduate & Developer"
   const location = c.location || "Kavala / Athens, Greece"
   const bio = c.bio || ""
   const statusText = c.statusText || ""

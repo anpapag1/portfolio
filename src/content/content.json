@@ -8,10 +8,10 @@
       "height": 240,
       "content": {
         "name": "Antonis Papageorgiou",
-        "title": "CS Student & Developer",
+        "title": "CS Graduate & Developer",
         "subtitle": "",
         "location": "Kavala / Athens, Greece",
-        "bio": "CS undergrad at DUTH building custom hardware, firmware, and web apps. When I'm not designing macro pads or writing C++, I compete in ICPC and build software at Crowdpolicy."
+        "bio": "CS graduate from DUTH building custom hardware, firmware, and web apps. When I'm not designing macro pads or writing C++, I compete in ICPC and build software at Crowdpolicy."
       }
     },
     {
@@ -131,7 +131,7 @@
             "degree": "B.Sc. in Computer Science",
             "school": "Democritus University of Thrace",
             "location": "Kavala, Greece",
-            "period": "2023 — 2026 (exp.)",
+            "period": "2023 — 2026",
             "desc": "Computer Science degree focusing on systems programming, data structures, and computer architecture.",
             "highlights": ["Software Dev", "Embedded Systems", "Algorithms", "IoT"]
           }
